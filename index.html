@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="FASHION WEEK: tienda especializada en ropa formal negra para damas y caballeros.">
+  <meta name="keywords" content="ropa formal, ternos, smoking, vestidos, blazers, moda elegante, Fashion Week">
+  <title>FASHION WEEK | Formal Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/premium.js"></script>
+  <script defer src="js/account.js"></script>
+  <script defer src="js/commerce.js"></script>
+</head>
+<body>
+  <div id="fwLoader" class="fw-loader" aria-hidden="true"><div class="loader-logo">FASHION <b>WEEK</b></div><small>FORMAL ATELIER</small><div class="loader-track"><i></i></div></div>
+  <noscript><p class="demo-notice">Activa JavaScript para usar el catálogo y el carrito.</p></noscript>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <button class="mobile-menu-button icon-button" id="mobileMenuButton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <a class="brand" href="#inicio" aria-label="FASHION WEEK, inicio">
+        <span class="brand-name">FASHION <b>WEEK</b></span>
+        <small>FORMAL ATELIER</small>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo" data-gender-link="Dama">Damas</a>
+        <a href="#catalogo" data-gender-link="Caballero">Caballeros</a>
+        <a href="#catalogo" data-category-nav="Trajes">Trajes</a>
+        <a href="#catalogo" data-category-nav="Vestidos">Vestidos</a>
+        <a href="#colecciones">Colecciones</a>
+        <a href="#nosotros">Nuestra marca</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" id="searchShortcut" type="button" aria-label="Buscar prendas" title="Buscar prendas">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <button class="icon-button" id="profileButton" type="button" aria-label="Mi cuenta" title="Mi cuenta">
+          <svg id="profileIcon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5"/><path d="M4 21v-2a8 8 0 0 1 16 0v2Z"/></svg>
+          <span class="profile-initial" id="profileInitial" hidden></span>
+        </button>
+        <button class="icon-button count-button" id="favoritesButton" type="button" aria-label="Mis favoritos" title="Favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.3 5.3 0 0 0-7.5 0L12 5.9l-1.3-1.3a5.3 5.3 0 0 0-7.5 7.5l1.3 1.3L12 21l7.5-7.6 1.3-1.3a5.3 5.3 0 0 0 0-7.5Z"/></svg>
+          <span class="mini-count" id="favoriteCount">0</span>
+        </button>
+        <button class="icon-button count-button" id="cartButton" type="button" aria-label="Mi carrito" title="Mi carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+          <span class="count-bubble" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+    <div class="preferences container" aria-label="Preferencias de visualización">
+      <span class="pref-note" id="currencyNote">Precios referenciales · PEN</span>
+      <label><span>Idioma</span><select id="languageSelect" aria-label="Idioma"><option value="es">ES</option><option value="en">EN (UI)</option></select></label>
+      <label><span>Moneda</span><select id="currencySelect" aria-label="Moneda"><option value="PEN">PEN S/</option><option value="USD">USD $</option><option value="EUR">EUR €</option></select></label>
+      <button type="button" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">◐ <span>Modo oscuro</span></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-image">
+        <img src="assets/images/hero.webp" alt="Modelos con traje y vestido formal negro de FASHION WEEK" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        
+        <h1>LA ELEGANCIA<br><em>QUE TE DEFINE</em></h1>
+        <p class="hero-description">Descubre nuestra colección de ropa formal, diseñada para resaltar tu personalidad, proyectar confianza y dejar huella en cada ocasión.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="button button-light">
+            <span class="button-label">EXPLORAR COLECCIÓN</span>
+            <span class="button-arrow" aria-hidden="true"></span>
+          </a>
+          <a href="#nosotros" class="button light-link">
+            <span class="button-label">CONOCE NUESTRA ESENCIA</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS FASHION WEEK: TARJETAS PREMIUM -->
+    <section class="benefit-strip container" aria-label="Beneficios de FASHION WEEK">
+      <article class="benefit">
+        <div class="benefit-symbol" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M3 5L8 2L12 6L16 2L21 5L18 10L16 9V22H8V9L6 10Z"/>
+            <path d="M10 4L12 6L14 4L13 9L14 16L12 19L10 16L11 9Z"/>
+          </svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Moda formal</h3>
+          <p>Una colección especializada para damas y caballeros.</p>
+        </div>
+      </article>
+      <article class="benefit">
+        <div class="benefit-symbol" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M3 9L7 3H17L21 9L12 21Z"/>
+            <path d="M3 9H21M7 3L12 21L17 3"/>
+          </svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Estilo atemporal</h3>
+          <p>El negro como protagonista de la elegancia.</p>
+        </div>
+      </article>
+      <article class="benefit">
+        <div class="benefit-symbol" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M3 7H21L20 22H4Z"/>
+            <path d="M8 9V5A4 4 0 0 1 16 5V9"/>
+          </svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Compra sencilla</h3>
+          <p>Explora, selecciona y realiza tu pedido en línea.</p>
+        </div>
+      </article>
+      <article class="benefit">
+        <div class="benefit-symbol" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+            <circle cx="12" cy="12" r="10"/>
+            <ellipse cx="12" cy="12" rx="4" ry="10"/>
+            <path d="M2 12H22M5 6H19M5 18H19"/>
+          </svg>
+        </div>
+        <div class="benefit-content">
+          <h3>Alcance internacional</h3>
+          <p>Pedidos desde diferentes países, sujetos a confirmación.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section container" id="categorias">
+      <div class="section-heading">
+        <p class="eyebrow">Encuentra tu estilo</p>
+        <h2>COMPRA POR <em>CATEGORÍA</em></h2>
+        <p>Prendas formales seleccionadas para cada ocasión.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+<section class="section container collections-section" id="colecciones">
+  <div class="section-heading"><p class="eyebrow">FASHION WEEK / EDITORIAL</p><h2>COLECCIONES <em>EXCLUSIVAS</em></h2><p>Encuentra una propuesta formal para cada ocasión.</p></div>
+  <div class="collections-grid">
+    <button class="collection-card collection-card--suit" data-collection="men" type="button"><img src="assets/images/suit.webp" alt="Traje negro" loading="lazy"><span><small>01 / CABALLEROS</small><strong>BLACK EDITION</strong><em>Ver colección ↗</em></span></button>
+    <button class="collection-card collection-card--dress" data-collection="women" type="button"><img src="assets/images/dress.webp" alt="Vestido formal negro" loading="lazy"><span><small>02 / DAMAS</small><strong>NOIR COLLECTION</strong><em>Ver colección ↗</em></span></button>
+    <button class="collection-card collection-card--blazer" data-collection="executive" type="button"><img src="assets/images/blazer.webp" alt="Blazer formal" loading="lazy"><span><small>03 / OFICINA</small><strong>EXECUTIVE STYLE</strong><em>Ver colección ↗</em></span></button>
+    <button class="collection-card collection-card--gown" data-collection="gala" type="button"><img src="assets/images/gown.webp" alt="Vestido de gala" loading="lazy"><span><small>04 / EVENTOS</small><strong>GALA PREMIUM</strong><em>Ver colección ↗</em></span></button>
+  </div>
+</section>
+    <section class="catalog-section" id="catalogo">
+      <div class="section container">
+        <div class="section-heading">
+          <p class="eyebrow">FASHION WEEK COLLECTION</p>
+          <h2>PIEZAS <em>DESTACADAS</em></h2>
+          <p>Diseños formales exclusivamente en negro para damas y caballeros.</p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="gender-filters" id="genderFilters" aria-label="Filtrar por colección">
+            <button class="filter-chip active" type="button" data-gender="Todos">Todo</button>
+            <button class="filter-chip" type="button" data-gender="Dama">Damas</button>
+            <button class="filter-chip" type="button" data-gender="Caballero">Caballeros</button>
+          </div>
+          <div class="catalog-controls">
+            <div class="search-wrap"><label class="search-field"><span>⌕</span><input type="search" id="searchInput" placeholder="Buscar prendas..." aria-label="Buscar prendas" autocomplete="off" aria-controls="searchSuggestions"></label><div id="searchSuggestions" class="suggestions" hidden></div></div>
+            <select id="categoryFilter" aria-label="Filtrar por categoría"><option value="Todas">Todas las categorías</option></select>
+            <select id="sizeFilter" aria-label="Filtrar por talla">
+              <option value="Todas">Todas las tallas</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>Única</option>
+            </select>
+            <select id="sortFilter" aria-label="Ordenar productos">
+              <option value="featured">Destacados</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option><option value="az">Nombre: A-Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="price-filter">
+          <label for="priceRange">Precio máximo: <strong id="priceValue">S/ 900</strong></label>
+          <input type="range" id="priceRange" min="20" max="900" step="10" value="900">
+          <label class="stock-filter"><input type="checkbox" id="stockOnly"> Mostrar solo productos disponibles</label>
+        </div>
+
+        <div id="collectionNotice" class="collection-notice" hidden></div><div class="catalog-status">
+          <span id="resultsCount" aria-live="polite">Productos destacados</span>
+          <button class="clear-filters" id="clearFilters" type="button">Limpiar filtros ×</button>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="editorial-banner" id="nosotros">
+      <div class="editorial-image"><img src="assets/images/suit.webp" alt="Detalle de un traje formal negro" loading="lazy"></div>
+      <div class="editorial-copy">
+        <p class="eyebrow light">Nuestra filosofía</p>
+        <h2>EL NEGRO.<br>UNA FORMA DE <em>DESTACAR.</em></h2>
+        <p>En FASHION WEEK creemos que vestir formal es una manera de expresar confianza, personalidad y distinción. Nuestra identidad está inspirada en la elegancia del negro y en los detalles que hacen especial cada prenda.</p>
+        <a href="#catalogo" class="button button-light">DESCUBRIR LA COLECCIÓN <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="size-promo container">
+      <div class="size-promo-copy">
+        <p class="eyebrow">Compra con confianza</p>
+        <h2>ENCUENTRA<br>TU <em>TALLA IDEAL.</em></h2>
+        <p>Consulta nuestra guía orientativa de medidas antes de elegir tu prenda.</p>
+        <button class="button button-dark" id="openSizeGuide" type="button">CONSULTAR GUÍA DE TALLAS <span>↗</span></button>
+      </div>
+      <div class="size-promo-art"><span class="monogram">FW</span><small>FIT GUIDE · BLACK EDITION</small></div>
+    </section>
+
+    <section class="promise-section" id="envios">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">El compromiso FASHION WEEK</p>
+          <h2>DETALLES QUE <em>IMPORTAN.</em></h2>
+          <p>Una experiencia de compra clara desde la elección hasta la coordinación de entrega.</p>
+        </div>
+        <div class="promise-grid">
+          <article><span>01</span><h3>Selección formal</h3><p>Una tienda especializada en prendas elegantes para damas y caballeros.</p></article>
+          <article><span>02</span><h3>Información clara</h3><p>Detalles, tallas y precios visibles antes de añadir productos al carrito.</p></article>
+          <article><span>03</span><h3>Atención al cliente</h3><p>Un espacio para consultas, indicaciones de pedido y orientación de compra.</p></article>
+          <article><span>04</span><h3>Entrega coordinada</h3><p>La cobertura, tarifa y fecha de entrega se confirman según el destino.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section container" id="preguntas">
+      <div class="section-heading">
+        <p class="eyebrow">¿Necesitas ayuda?</p>
+        <h2>PREGUNTAS <em>FRECUENTES.</em></h2>
+        <p>Información útil para realizar tu pedido.</p>
+      </div>
+      <div class="faq-list">
+        <details><summary>¿Qué tipo de prendas vende FASHION WEEK?</summary><p>La tienda está dedicada exclusivamente a ropa formal negra para damas y caballeros: trajes, smokings, blazers, camisas, pantalones, vestidos y accesorios formales.</p></details>
+        <details><summary>¿Cómo puedo elegir la talla correcta?</summary><p>Consulta la guía de tallas y compara las medidas con una prenda que te quede bien. Las medidas son orientativas y deben contrastarse con la ficha real del producto.</p></details>
+        <details><summary>¿Puedo realizar un pedido desde otro país?</summary><p>El formulario permite registrar un país y una dirección internacional. La disponibilidad, tarifa, impuestos y plazos de envío deben confirmarse antes de aceptar la compra.</p></details>
+        <details><summary>¿Puedo pagar con tarjeta?</summary><p>El prototipo permite registrar una preferencia de pago, pero no procesa cobros. Para recibir pagos reales será necesario integrar una pasarela autorizada en un servidor seguro.</p></details>
+        <details><summary>¿Cómo consulto mi pedido?</summary><p>En esta demostración puedes consultar pedidos registrados desde el mismo navegador mediante el código de pedido. El seguimiento logístico real requiere conexión con un operador de transporte.</p></details>
+        <details><summary>¿Cómo funcionan los cambios y devoluciones?</summary><p>Las condiciones definitivas de cambios, devoluciones y reembolsos deberán publicarse y revisarse antes de iniciar las ventas.</p></details>
+        <details><summary>¿Cómo puedo comunicarme por WhatsApp?</summary><p>Los botones de contacto abren WhatsApp con un mensaje preparado. Si la tienda todavía no configura un número comercial, podrás elegir el contacto al que deseas enviar el mensaje.</p></details>
+      </div>
+    </section>
+
+    <section class="contact-section container" id="contacto">
+      <div class="section-heading">
+        <p class="eyebrow">Atención al cliente</p>
+        <h2>¿PODEMOS <em>AYUDARTE?</em></h2>
+        <p>Envíanos una consulta sobre prendas, tallas o pedidos.</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <div class="form-field"><label for="contactName">Nombre completo</label><input id="contactName" name="name" required autocomplete="name" placeholder="Tu nombre"></div>
+        <div class="form-field"><label for="contactEmail">Correo electrónico</label><input id="contactEmail" name="email" type="email" required autocomplete="email" placeholder="correo@ejemplo.com"></div>
+        <div class="form-field full"><label for="contactSubject">Motivo de consulta</label><select id="contactSubject" name="subject"><option>Consulta sobre un producto</option><option>Consulta sobre un pedido</option><option>Información de envíos</option><option>Cambios y devoluciones</option><option>Otra consulta</option></select></div>
+        <div class="form-field full"><label for="contactMessage">Mensaje</label><textarea id="contactMessage" name="message" rows="4" required placeholder="Escribe tu consulta..."></textarea></div>
+        <div class="contact-actions full"><button type="submit" class="button button-dark">GUARDAR Y PREPARAR CONSULTA</button><button type="button" class="button button-whatsapp" id="contactWhatsAppDirect">CONSULTAR POR WHATSAPP</button></div>
+        <p class="form-note full">La consulta se guarda en este navegador. También puedes abrir WhatsApp con el mensaje preparado para enviarlo al contacto que elijas.</p>
+      </form>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="newsletter-inner">
+        <p class="eyebrow light">Acceso a nuevas colecciones</p>
+        <h2>FORMA PARTE DE <em>FASHION WEEK.</em></h2>
+        <p>Regístrate para recibir novedades y lanzamientos de nuestra colección formal.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" name="email" placeholder="Ingresa tu correo electrónico" autocomplete="email" required aria-label="Correo electrónico">
+          <button type="submit">SUSCRIBIRME ↗</button>
+        </form>
+        <small id="newsletterMessage" class="form-message" role="status" aria-live="polite"></small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-about">
+        <a href="#inicio" class="footer-brand">FASHION WEEK<small>FORMAL ATELIER</small></a>
+        <p>Moda formal negra para damas y caballeros. Elegancia sin fronteras.</p>
+      </div>
+      <div class="footer-column"><h3>COLECCIÓN</h3><a href="#catalogo">Catálogo</a><a href="#categorias">Categorías</a><a href="#catalogo" data-footer-gender="Dama">Damas</a><a href="#catalogo" data-footer-gender="Caballero">Caballeros</a></div>
+      <div class="footer-column"><h3>MI CUENTA</h3><button type="button" class="footer-link" id="footerProfileButton">Mi perfil</button><button type="button" class="footer-link" id="footerCartButton">Mi carrito</button><button type="button" class="footer-link" id="footerOrdersButton">Mis pedidos</button><button type="button" class="footer-link" id="footerTrackingButton">Rastrear pedido</button><button type="button" class="footer-link" id="footerFavoritesButton">Mis favoritos</button></div>
+      <div class="footer-column"><h3>ATENCIÓN</h3><button type="button" class="footer-link" data-policy="shipping">Envíos y entregas</button><button type="button" class="footer-link" data-policy="returns">Cambios y devoluciones</button><button type="button" class="footer-link" data-policy="privacy">Privacidad</button><a href="#contacto">Contáctanos</a></div>
+    </div>
+    <div class="footer-extra container"><div><strong>ATENCIÓN DIGITAL</strong><p>Consultas y pedidos de demostración.</p><button type="button" class="footer-link" id="footerWhatsApp">WhatsApp / contacto</button></div><div><strong>MEDIOS DE PAGO</strong><p>Tarjeta y transferencia: por integrar.</p><span class="payment-chip">VISA · MC</span> <span class="payment-chip">Transferencia</span></div><div><strong>REDES SOCIALES</strong><p id="socialLinks">Perfiles oficiales por configurar.</p></div></div><div class="footer-bottom container"><span>© 2026 FASHION WEEK. Todos los derechos reservados.</span><span>BLACK FORMAL COLLECTION</span></div>
+  </footer>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- CARRITO -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrito de compras">
+    <div class="drawer-head">
+      <div><p class="eyebrow">FASHION WEEK</p><h2>Tu carrito</h2></div>
+      <button type="button" class="close-button" data-close-cart aria-label="Cerrar carrito">×</button>
+    </div>
+    <div class="cart-progress"><span class="current">1 · Carrito</span><span>2 · Datos</span><span>3 · Confirmación</span></div><div class="drawer-items" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="coupon-row"><input id="couponInput" type="text" placeholder="Código de descuento" aria-label="Código de descuento"><button type="button" id="applyCoupon">APLICAR</button></div>
+      <small class="coupon-message" id="couponMessage">Prueba WEEK10 o BLACK15 en esta demostración.</small>
+      <div class="total-row"><span>Subtotal</span><strong id="cartSubtotal">S/ 0.00</strong></div>
+      <div class="total-row discount-row" id="discountRow" hidden><span>Descuento</span><strong id="cartDiscount">- S/ 0.00</strong></div>
+      <div class="total-row cart-grand"><strong>Total de prendas</strong><strong id="cartGrandTotal">S/ 0.00</strong></div><p class="drawer-note">El envío se cotiza según el país y la dirección de destino.</p>
+      <button type="button" class="button button-dark full-width" id="checkoutButton">CONTINUAR CON EL PEDIDO</button>
+      <button type="button" class="button button-whatsapp full-width" id="cartWhatsAppButton">CONSULTAR MI CARRITO POR WHATSAPP</button>
+      <button type="button" class="text-button full-width" id="continueShopping">SEGUIR COMPRANDO</button>
+    </div>
+  </aside>
+
+  <!-- DETALLE DE PRODUCTO -->
+  <section class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal-panel product-modal-panel"><button type="button" class="modal-close" data-close-modal="productModal" aria-label="Cerrar">×</button><div id="productDetail"></div></div>
+  </section>
+
+  <!-- CUENTA: REGISTRO, INICIO DE SESIÓN Y PERFIL LOCAL -->
+  <section class="modal" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+    <div class="modal-panel account-panel">
+      <div class="modal-heading">
+        <div><p class="eyebrow">FASHION WEEK / PRIVATE ACCESS</p><h2 id="profileTitle">Mi cuenta</h2></div>
+        <button type="button" class="modal-close inline-close" data-close-modal="profileModal" aria-label="Cerrar">×</button>
+      </div>
+
+      <div id="accountAuthView">
+        <p class="modal-intro">Crea tu espacio personal para guardar tus datos y agilizar tus pedidos en este dispositivo.</p>
+        <div class="account-tabs" role="tablist" aria-label="Acceso a la cuenta">
+          <button type="button" class="account-tab active" data-account-tab="login" aria-selected="true">Iniciar sesión</button>
+          <button type="button" class="account-tab" data-account-tab="register" aria-selected="false">Crear cuenta</button>
+        </div>
+        <form id="loginForm" class="form-grid account-form" autocomplete="on">
+          <div class="form-field full"><label for="loginEmail">Correo electrónico</label><input id="loginEmail" name="email" type="email" required autocomplete="username" placeholder="correo@ejemplo.com"></div>
+          <div class="form-field full"><label for="loginPassword">Contraseña</label><input id="loginPassword" name="password" type="password" required minlength="8" autocomplete="current-password" placeholder="Mínimo 8 caracteres"></div>
+          <div class="form-actions full"><button type="submit" class="button button-dark full-width">ENTRAR A MI CUENTA</button></div>
+          <p class="account-switch full">¿Todavía no tienes cuenta? <button type="button" data-account-tab="register">Regístrate aquí</button></p>
+        </form>
+        <form id="registerForm" class="form-grid account-form" autocomplete="on" hidden>
+          <div class="form-field full"><label for="registerName">Nombre completo</label><input id="registerName" name="name" required autocomplete="name" maxlength="90" placeholder="Tu nombre y apellidos"></div>
+          <div class="form-field full"><label for="registerEmail">Correo electrónico</label><input id="registerEmail" name="email" type="email" required autocomplete="email" placeholder="correo@ejemplo.com"></div>
+          <div class="form-field"><label for="registerPhone">Teléfono (opcional)</label><input id="registerPhone" name="phone" type="tel" autocomplete="tel" placeholder="+51 ..."></div>
+          <div class="form-field"><label for="registerSize">Talla habitual</label><select id="registerSize" name="size"><option value="">Seleccionar</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></div>
+          <div class="form-field full"><label for="registerPassword">Crear contraseña</label><input id="registerPassword" name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="Mínimo 8 caracteres"></div>
+          <div class="form-field full"><label for="registerPasswordConfirm">Confirmar contraseña</label><input id="registerPasswordConfirm" name="passwordConfirm" type="password" required minlength="8" autocomplete="new-password" placeholder="Repite tu contraseña"></div>
+          <div class="form-field full"><label class="terms-check"><input id="registerAccept" type="checkbox" required> Acepto que mis datos se guarden temporalmente en este navegador para esta demostración.</label></div>
+          <div class="form-actions full"><button type="submit" class="button button-dark full-width">CREAR MI CUENTA</button></div>
+          <p class="account-switch full">¿Ya tienes cuenta? <button type="button" data-account-tab="login">Inicia sesión</button></p>
+        </form>
+        <p id="accountMessage" class="account-message" role="status" aria-live="polite"></p>
+        <p class="privacy-note account-privacy">Cuenta demostrativa: los datos se guardan únicamente en este navegador. No hay servidor, recuperación de contraseña ni sincronización entre dispositivos. No uses una contraseña que utilices en otros servicios.</p>
+      </div>
+
+      <div id="accountProfileView" hidden>
+        <div class="account-welcome">
+          <span class="account-avatar" id="accountProfileAvatar">FW</span>
+          <div><p class="eyebrow">Bienvenido/a</p><h3 id="accountUserName">Tu perfil</h3><p id="accountUserEmail"></p></div>
+          <button type="button" class="text-button account-logout" id="logoutButton">Cerrar sesión</button>
+        </div>
+        <p class="modal-intro">Actualiza tus datos y preferencias. Se guardarán localmente en este navegador.</p>
+        <form id="profileForm" class="form-grid">
+          <div class="form-field"><label for="profileName">Nombre completo</label><input id="profileName" name="name" autocomplete="name" placeholder="Tu nombre" required></div>
+          <div class="form-field"><label for="profileEmail">Correo electrónico</label><input id="profileEmail" name="email" type="email" autocomplete="email" placeholder="correo@ejemplo.com" required readonly></div>
+          <div class="form-field"><label for="profilePhone">Teléfono</label><input id="profilePhone" name="phone" type="tel" autocomplete="tel" placeholder="+51 ..."></div>
+          <div class="form-field"><label for="profileSize">Talla habitual</label><select id="profileSize" name="size"><option value="">Seleccionar</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></div>
+          <div class="form-field full"><label for="profilePreference">Colección preferida</label><select id="profilePreference" name="preference"><option value="Ambas">Damas y caballeros</option><option value="Dama">Damas</option><option value="Caballero">Caballeros</option></select></div>
+          <div class="form-field full"><label for="profileAddress">Dirección habitual (opcional)</label><input id="profileAddress" name="address" autocomplete="street-address" placeholder="Dirección de entrega"></div>
+          <div class="form-actions full"><button type="submit" class="button button-dark">GUARDAR CAMBIOS</button></div>
+        </form>
+        <p class="privacy-note">Esta cuenta es local y temporal. Para tener acceso desde varios dispositivos se necesitará una base de datos y autenticación en un servidor seguro.</p>
+        <button type="button" class="text-button danger-link" id="deleteAccountButton">Eliminar cuenta de este navegador</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAVORITOS -->
+  <section class="modal" id="favoritesModal" role="dialog" aria-modal="true" aria-labelledby="favoritesTitle">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><p class="eyebrow">Tus prendas guardadas</p><h2 id="favoritesTitle">Mis favoritos</h2></div><button type="button" class="modal-close inline-close" data-close-modal="favoritesModal" aria-label="Cerrar">×</button></div>
+      <div id="favoritesList" class="simple-list"></div>
+    </div>
+  </section>
+
+  <!-- HISTORIAL DE PEDIDOS -->
+  <section class="modal" id="ordersModal" role="dialog" aria-modal="true" aria-labelledby="ordersTitle">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><p class="eyebrow">Tu historial</p><h2 id="ordersTitle">Mis pedidos</h2></div><button type="button" class="modal-close inline-close" data-close-modal="ordersModal" aria-label="Cerrar">×</button></div>
+      <div id="ordersList" class="simple-list"></div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO DE PEDIDO -->
+  <section class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-panel checkout-panel">
+      <div class="modal-heading"><div><p class="eyebrow">Último paso</p><h2 id="checkoutTitle">Datos de entrega</h2></div><button type="button" class="modal-close inline-close" data-close-modal="checkoutModal" aria-label="Cerrar">×</button></div>
+      <p class="modal-intro">Completa tus datos para registrar el pedido. En esta versión no se realizan cobros ni envíos reales.</p>
+      <form id="checkoutForm" class="form-grid">
+        <div class="form-field"><label for="orderName">Nombre completo *</label><input id="orderName" name="name" required autocomplete="name"></div>
+        <div class="form-field"><label for="orderEmail">Correo electrónico *</label><input id="orderEmail" name="email" type="email" required autocomplete="email"></div>
+        <div class="form-field"><label for="orderPhone">Teléfono *</label><input id="orderPhone" name="phone" type="tel" required autocomplete="tel"></div>
+        <div class="form-field"><label for="orderCountry">País *</label><select id="orderCountry" name="country" required><option value="">Seleccionar país</option><option>Perú</option><option>Argentina</option><option>Bolivia</option><option>Brasil</option><option>Chile</option><option>Colombia</option><option>Ecuador</option><option>México</option><option>Estados Unidos</option><option>Canadá</option><option>España</option><option>Francia</option><option>Italia</option><option>Alemania</option><option>Reino Unido</option><option>Japón</option><option>Otro país</option></select></div>
+        <div class="form-field"><label for="orderCity">Ciudad *</label><input id="orderCity" name="city" required autocomplete="address-level2"></div>
+        <div class="form-field"><label for="orderPostal">Código postal</label><input id="orderPostal" name="postal" autocomplete="postal-code"></div>
+        <div class="form-field full"><label for="orderAddress">Dirección completa *</label><input id="orderAddress" name="address" required autocomplete="street-address" placeholder="Calle, número, departamento..."></div>
+        <div class="form-field full"><label for="orderNotes">Indicaciones adicionales</label><textarea id="orderNotes" name="notes" rows="3" placeholder="Referencia de entrega o comentarios"></textarea></div>
+        <div class="form-field full"><label for="paymentMethod">Preferencia de pago</label><select id="paymentMethod" name="payment"><option>Coordinar pago</option><option>Tarjeta (por integrar)</option><option>Transferencia (por coordinar)</option></select></div>
+        <div class="order-summary full" id="checkoutSummary"></div>
+        <div class="form-field full"><label class="terms-check"><input type="checkbox" id="acceptTerms" name="acceptTerms" required> Confirmo que mis datos son correctos y entiendo que este pedido es una demostración.</label></div>
+        <div class="form-actions full"><button type="submit" class="button button-dark">REGISTRAR PEDIDO DE DEMOSTRACIÓN</button></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONFIRMACIÓN -->
+  <section class="modal" id="confirmationModal" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle">
+    <div class="modal-panel confirmation-panel">
+      <button type="button" class="modal-close" data-close-modal="confirmationModal" aria-label="Cerrar">×</button>
+      <div class="success-mark">✓</div><p class="eyebrow">FASHION WEEK</p>
+      <h2 id="confirmationTitle">Pedido registrado</h2>
+      <p id="confirmationText"></p>
+      <div class="order-code" id="confirmationCode"></div>
+      <div id="confirmationSummary" class="confirmation-summary"></div>
+      <div class="confirmation-actions"><button type="button" class="button button-dark" id="downloadReceiptButton">DESCARGAR RESUMEN</button><button type="button" class="button button-whatsapp" id="confirmationWhatsAppButton">CONSULTAR POR WHATSAPP</button></div>
+      <p class="privacy-note">No se realizó ningún cobro ni se generó un envío real. El resumen es un comprobante demostrativo guardado en este navegador.</p>
+      <button type="button" class="button button-outline-dark full-width" data-close-modal="confirmationModal">CONTINUAR</button>
+    </div>
+  </section>
+
+  <!-- GUÍA DE TALLAS -->
+  <section class="modal" id="sizeModal" role="dialog" aria-modal="true" aria-labelledby="sizeTitle">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><p class="eyebrow">Compra con confianza</p><h2 id="sizeTitle">Guía de tallas</h2></div><button type="button" class="modal-close inline-close" data-close-modal="sizeModal" aria-label="Cerrar">×</button></div>
+      <p class="modal-intro">Tabla orientativa en centímetros. Las medidas definitivas deben validarse con cada proveedor y prenda.</p>
+      <div class="size-tabs"><button type="button" class="filter-chip active" data-size-gender="Dama">Damas</button><button type="button" class="filter-chip" data-size-gender="Caballero">Caballeros</button></div>
+      <div id="sizeTable"></div>
+      <div class="size-measure-help"><h3>Cómo tomar tus medidas</h3><ul><li><strong>Busto o pecho:</strong> rodea la parte más amplia del torso, sin apretar la cinta.</li><li><strong>Cintura:</strong> mide la parte más estrecha del abdomen.</li><li><strong>Cadera:</strong> mide la zona más amplia de la cadera.</li><li><strong>Consejo:</strong> mantén la cinta horizontal y usa centímetros.</li></ul></div>
+      <p class="privacy-note">Guía orientativa para el prototipo. Las medidas, composición y disponibilidad definitivas deben confirmarse con la ficha real de cada prenda y su proveedor.</p>
+    </div>
+  </section>
+
+  <!-- SEGUIMIENTO -->
+  <section class="modal" id="trackingModal" role="dialog" aria-modal="true" aria-labelledby="trackingTitle">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><p class="eyebrow">Consulta de compra</p><h2 id="trackingTitle">Rastrear pedido</h2></div><button type="button" class="modal-close inline-close" data-close-modal="trackingModal" aria-label="Cerrar">×</button></div>
+      <p class="modal-intro">Introduce el código de un pedido registrado en este navegador.</p>
+      <form id="trackingForm" class="track-form"><input id="trackingCode" name="code" placeholder="Ejemplo: FW-12345678" required><button type="submit" class="button button-dark">CONSULTAR</button></form>
+      <div id="trackingResult" class="tracking-result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- POLÍTICAS -->
+  <section class="modal" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+    <div class="modal-panel">
+      <div class="modal-heading"><div><p class="eyebrow">FASHION WEEK</p><h2 id="policyTitle">Información</h2></div><button type="button" class="modal-close inline-close" data-close-modal="policyModal" aria-label="Cerrar">×</button></div>
+      <div id="policyContent" class="policy-content"></div>
+      <p class="privacy-note">Texto modelo para el prototipo. Antes de operar comercialmente, debe revisarse y adaptarse a la legislación aplicable.</p>
+    </div>
+  </section>
+
+  <section class="modal" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle"><div class="modal-panel compare-panel"><div class="modal-heading"><h2 id="compareTitle">Comparar prendas</h2><button type="button" class="modal-close inline-close" data-close-modal="compareModal" aria-label="Cerrar">×</button></div><div id="compareContent"></div></div></section>
+  <div id="compareBar" class="compare-bar" hidden><span id="compareCount">0 prendas</span><button class="button button-dark" id="compareOpen" type="button">Comparar</button><button type="button" id="compareClear">×</button></div>
+  <div class="floating-tools"><button id="whatsappButton" type="button" title="WhatsApp / contacto" aria-label="WhatsApp o contacto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 11.5a8 8 0 0 1-8 8 9 9 0 0 1-3.5-.8L4 20l1.2-4.4A8 8 0 1 1 20 11.5Z"/><path d="M9 8c0 4 3 6 6 6l1-2-3-1-1 1-2-2 1-1-1-2z"/></svg></button><button type="button" id="backTop" aria-label="Volver arriba" title="Volver arriba" hidden>↑</button></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="cookie-note" id="cookieNote"><p>Este prototipo utiliza almacenamiento local para recordar carrito, perfil y preferencias. No envía información a un servidor.</p><button type="button" id="cookieAccept">ENTENDIDO</button></div>
+</body>
+</html>
